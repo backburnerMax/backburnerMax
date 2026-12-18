@@ -50,6 +50,7 @@
         <img src="https://img.shields.io/badge/Repo-Private%20(Company)-555555?style=flat-square&logo=github" alt="Private Repo" />
       </p>
       <p>Live Web Platform &amp; Infrastructure for HVAC / Commercial Solutions.</p>
+      <p><sub>⚙️ <b>Tech Stack:</b> PHP, JavaScript, MySQL, Nginx, Docker</sub></p>
       <p>
         <a href="https://arthasolusiaditama.com" target="_blank">
           <img src="https://img.shields.io/badge/Website-arthasolusiaditama.com-005387?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" />
