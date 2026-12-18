@@ -39,7 +39,7 @@
 
 ---
 
-### FEATURED PROJECTS
+### ON GOING PROJECTS
 
 - **🏢 PT Artha Solusi Aditama Corporate Portal**  
   Live Web Platform & Infrastructure for HVAC / Commercial Solutions.  
@@ -49,10 +49,10 @@
   Enterprise Cross-Platform Mobile App built for daily operational workflows.  
   ⚙️ **Tech Stack:** React Native, Reactwind, TypeScript Backend API, Node.js
 
-- **📝 Online Examination Web Platform*
-  A full-stack web-based examination system built with
-  React, PHP, and Node.js.
+- **📝 Online Examination Web Platform** *(In Development)*  
+  A full-stack web-based examination system built with React, PHP, and Node.js.  
   🔗 **Website:** [ujiansekolah.site](https://ujiansekolah.site/)
+  
 ---
 
 ### 📜 Certifications & Licenses
